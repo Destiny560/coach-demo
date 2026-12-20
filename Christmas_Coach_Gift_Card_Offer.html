@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$750 Coach Gift Card Promotional Offer</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Inter & Cinzel for luxury Coach typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base typography and smooth scrolling */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #FAFAFA;
+            background-image: 
+                radial-gradient(circle at 50% 0%, #FFFFFF 0%, #FAFAFA 65%, #F4F4F5 100%);
+            color: #111111;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Light-Grey Editorial Diagonal Pattern Overlay */
+        .xmas-pattern-overlay {
+            background-image: repeating-linear-gradient(
+                -45deg,
+                rgba(0, 0, 0, 0.018) 0px,
+                rgba(0, 0, 0, 0.018) 1px,
+                transparent 1px,
+                transparent 22px
+            );
+        }
+
+        /* Floating Light-Grey Christmas Vector Animations */
+        @keyframes floatDriftA {
+            0%, 100% {
+                transform: translate(0px, 0px) rotate(0deg);
+            }
+            50% {
+                transform: translate(6px, -16px) rotate(6deg);
+            }
+        }
+
+        @keyframes floatDriftB {
+            0%, 100% {
+                transform: translate(0px, 0px) rotate(0deg);
+            }
+            50% {
+                transform: translate(-8px, 14px) rotate(-7deg);
+            }
+        }
+
+        @keyframes floatDriftC {
+            0%, 100% {
+                transform: translateY(0px) scale(1);
+            }
+            50% {
+                transform: translateY(-12px) scale(1.04);
+            }
+        }
+
+        .xmas-float-1 {
+            animation: floatDriftA 7.5s ease-in-out infinite;
+        }
+
+        .xmas-float-2 {
+            animation: floatDriftB 8.5s ease-in-out infinite;
+        }
+
+        .xmas-float-3 {
+            animation: floatDriftC 6.5s ease-in-out infinite;
+        }
+
+        /* Coach Serif Wordmark Styling */
+        .coach-wordmark {
+            font-family: 'Cinzel', Georgia, serif;
+            letter-spacing: 0.14em;
+            font-weight: 800;
+        }
+
+        /* Gentle Vertical Bounce Animation for CTA Button */
+        @keyframes gentleBounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        /* Subtle Shimmer Sweep across the Black CTA Button */
+        @keyframes shimmerSweep {
+            0% {
+                transform: translateX(-120%) skewX(-20deg);
+            }
+            50%, 100% {
+                transform: translateX(220%) skewX(-20deg);
+            }
+        }
+
+        /* Subtle Floating Effect for Hero Card */
+        @keyframes subtleFloat {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-3px);
+            }
+        }
+
+        /* Staggered Fade-Up Entrance Animation */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sparkle Pulse */
+        @keyframes sparklePulse {
+            0%, 100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.25) rotate(12deg);
+                opacity: 0.8;
+            }
+        }
+
+        .animate-gentle-bounce {
+            animation: gentleBounce 2.2s ease-in-out infinite;
+        }
+
+        .animate-gentle-bounce:hover {
+            animation-play-state: paused;
+            transform: translateY(-2px) scale(1.015);
+        }
+
+        .animate-gentle-bounce:active {
+            transform: scale(0.97) !important;
+        }
+
+        .btn-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.22) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            animation: shimmerSweep 3.5s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        .animate-fade-up {
+            opacity: 0;
+            animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+
+        .sparkle-icon {
+            display: inline-block;
+            animation: sparklePulse 2s ease-in-out infinite;
+        }
+
+        /* Smooth Accordion Transition */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.32s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .accordion-content.open {
+            grid-template-rows: 1fr;
+        }
+
+        .accordion-inner {
+            overflow: hidden;
+        }
+
+        .chevron-icon {
+            transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .accordion-item.active .chevron-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Live Pill Transition */
+        .ticker-text {
+            transition: opacity 0.35s ease, transform 0.35s ease;
+        }
+        .ticker-exit {
+            opacity: 0;
+            transform: translateY(-6px);
+        }
+        .ticker-enter {
+            opacity: 0;
+            transform: translateY(6px);
+        }
+
+        /* Card Elevation & Crisp Borders on White Theme */
+        .elevated-card {
+            background-color: #FFFFFF;
+            border: 1px solid #ECECEE;
+            box-shadow: 0 12px 32px -6px rgba(0, 0, 0, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col items-center justify-start py-6 px-4 sm:py-10">
+
+    <!-- White Background with Floating Light-Grey Christmas Vector Line-Art -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+        <!-- Subtle Diagonal Micro-Stripe Texture -->
+        <div class="absolute inset-0 xmas-pattern-overlay"></div>
+
+        <!-- Subtle Light-Grey Watermarked Editorial 'CHRISTMAS' Typography -->
+        <div class="absolute top-12 -left-10 sm:left-4 select-none opacity-[0.04] -rotate-12">
+            <span class="coach-wordmark text-[56px] sm:text-[82px] text-[#111111] whitespace-nowrap tracking-[0.22em]">
+                CHRISTMAS
+            </span>
+        </div>
+        <div class="absolute bottom-20 -right-12 sm:right-4 select-none opacity-[0.035] -rotate-12">
+            <span class="coach-wordmark text-[50px] sm:text-[74px] text-[#111111] whitespace-nowrap tracking-[0.22em]">
+                VIP ACCESS
+            </span>
+        </div>
+
+        <!-- 1. Floating Grey Christmas Tree (Top Left) -->
+        <svg class="xmas-float-1 absolute top-20 left-[5%] sm:left-[14%] w-12 h-12 sm:w-14 sm:h-14 text-[#D4D4D8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L7 9h3l-4 6h4l-3 5h10l-3-5h4l-4-6h3l-5-7z"/>
+            <path d="M12 20v2"/>
+        </svg>
+
+        <!-- 2. Floating Grey Christmas Ornament (Top Right) -->
+        <svg class="xmas-float-2 absolute top-28 right-[5%] sm:right-[15%] w-12 h-12 sm:w-14 sm:h-14 text-[#D4D4D8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="2" x2="12" y2="5"/>
+            <rect x="10" y="5" width="4" height="2.5" rx="0.75"/>
+            <circle cx="12" cy="14.5" r="7"/>
+            <path d="M7.5 11.5c2.5 2 6.5 2 9 0"/>
+        </svg>
+
+        <!-- 3. Floating Grey Gift Box with Ribbon (Mid Left) -->
+        <svg class="xmas-float-2 absolute top-[44%] left-[4%] sm:left-[12%] w-11 h-11 sm:w-13 sm:h-13 text-[#D4D4D8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="8" width="18" height="4" rx="1"/>
+            <path d="M12 8v13"/>
+            <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+            <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+        </svg>
+
+        <!-- 4. Floating Grey Snowflake (Mid Right) -->
+        <svg class="xmas-float-1 absolute top-[48%] right-[4%] sm:right-[13%] w-11 h-11 sm:w-13 sm:h-13 text-[#D4D4D8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="2" x2="12" y2="22"/>
+            <line x1="4.93" y1="7.5" x2="19.07" y2="16.5"/>
+            <line x1="19.07" y1="7.5" x2="4.93" y2="16.5"/>
+            <path d="M9.5 4.5L12 7l2.5-2.5"/>
+            <path d="M9.5 19.5L12 17l2.5 2.5"/>
+        </svg>
+
+        <!-- 5. Floating Grey Gift Card Outline (Bottom Left) -->
+        <svg class="xmas-float-3 absolute bottom-36 left-[6%] sm:left-[16%] w-12 h-12 sm:w-14 sm:h-14 text-[#D4D4D8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="2.5"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+            <line x1="6" y1="15" x2="10" y2="15"/>
+        </svg>
+
+        <!-- 6. Floating Grey Luxury 4-Point Sparkles (Scattered) -->
+        <svg class="xmas-float-3 absolute top-56 left-[20%] sm:left-[24%] w-4 h-4 text-[#D4D4D8]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+        </svg>
+        <svg class="xmas-float-1 absolute bottom-24 right-[8%] sm:right-[18%] w-5 h-5 text-[#D4D4D8]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+        </svg>
+        <svg class="xmas-float-2 absolute bottom-64 right-[19%] sm:right-[25%] w-3.5 h-3.5 text-[#D4D4D8]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+        </svg>
+    </div>
+
+    <!-- Main Mobile-First Container (max-width: 440px) -->
+    <main class="relative z-10 w-full max-w-[440px] flex flex-col items-center space-y-5">
+
+        <!-- 1. Top Live Social Proof Pill -->
+        <div class="animate-fade-up w-full flex justify-center">
+            <div class="inline-flex items-center gap-2 bg-white border border-[#EAEAEA] rounded-full px-4 py-2 shadow-[0_4px_14px_rgba(0,0,0,0.04)] max-w-full overflow-hidden">
+                <span class="sparkle-icon text-sm select-none" aria-hidden="true">✨</span>
+                <p id="social-proof-text" class="ticker-text text-[13px] sm:text-sm text-[#333333] font-medium whitespace-nowrap truncate">
+                    <strong class="font-bold text-black">98 people</strong> claimed <strong class="font-bold text-black">$750</strong> from <strong class="font-bold text-black underline decoration-black/40 underline-offset-2">Ontario!</strong>
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. Hero Offer Card -->
+        <section class="animate-fade-up delay-100 w-full elevated-card rounded-[24px] px-6 py-8 sm:py-9 flex flex-col items-center text-center transition-transform duration-300 hover:-translate-y-0.5">
+            
+            <!-- Sleek Christmas Edition Micro-Badge -->
+            <div class="mb-4 inline-flex items-center gap-1.5 bg-black text-white rounded-full px-3.5 py-1 shadow-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                <span class="text-[10px] font-bold uppercase tracking-[0.22em]">
+                    Christmas Edition
+                </span>
+            </div>
+
+            <!-- Coach New York Typography Logo -->
+            <div class="mb-5 flex flex-col items-center select-none" aria-label="Coach New York Logo">
+                <!-- COACH Wordmark -->
+                <div class="coach-wordmark text-[34px] sm:text-[38px] leading-none text-black tracking-[0.16em] pl-[0.16em]">
+                    COACH
+                </div>
+                <!-- NEW YORK Sub-label -->
+                <div class="text-[10.5px] sm:text-[11px] font-semibold text-black tracking-[0.36em] pl-[0.36em] mt-1.5 uppercase">
+                    NEW YORK
+                </div>
+            </div>
+
+            <!-- Headline Offer Amount ($750 in crisp solid black) -->
+            <div class="mt-2 mb-1.5">
+                <h1 class="text-[54px] sm:text-[60px] font-black text-black leading-none tracking-tight">
+                    $750
+                </h1>
+            </div>
+
+            <!-- Subtitle -->
+            <p class="text-[12px] sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#555555]">
+                COACH GIFT CARD
+            </p>
+        </section>
+
+        <!-- 3. 4-Step Instructions Card -->
+        <section class="animate-fade-up delay-200 w-full elevated-card rounded-[24px] p-6 sm:p-7">
+            <ol class="space-y-4 sm:space-y-5">
+                <!-- Step 1 -->
+                <li class="flex items-center gap-4 group transition-transform duration-200 hover:translate-x-1">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-black text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        1
+                    </span>
+                    <span class="text-[15px] sm:text-[16px] font-semibold text-[#111111]">
+                        Continue to Offer
+                    </span>
+                </li>
+
+                <!-- Step 2 -->
+                <li class="flex items-center gap-4 group transition-transform duration-200 hover:translate-x-1">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-black text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        2
+                    </span>
+                    <span class="text-[15px] sm:text-[16px] font-semibold text-[#111111]">
+                        Enter basic details
+                    </span>
+                </li>
+
+                <!-- Step 3 -->
+                <li class="flex items-center gap-4 group transition-transform duration-200 hover:translate-x-1">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-black text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        3
+                    </span>
+                    <span class="text-[15px] sm:text-[16px] font-semibold text-[#111111]">
+                        Complete 4-5 partner deals
+                    </span>
+                </li>
+
+                <!-- Step 4 -->
+                <li class="flex items-center gap-4 group transition-transform duration-200 hover:translate-x-1">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-black text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        4
+                    </span>
+                    <span class="text-[15px] sm:text-[16px] font-semibold text-[#111111] leading-snug">
+                        You'll be notified if there's a reward for you
+                    </span>
+                </li>
+            </ol>
+        </section>
+
+        <!-- 4. Primary CTA Button (Gentle Bounce + Shimmer + Exact Offer URL) -->
+        <div class="animate-fade-up delay-300 w-full pt-1 pb-1">
+            <a 
+                href="https://linkthem.net/?offer_id=3634&aff_id=170611"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="animate-gentle-bounce btn-shimmer block w-full bg-black hover:bg-[#1A1A1A] text-white text-center font-bold text-[17px] sm:text-[18px] py-4 px-6 rounded-full shadow-[0_12px_26px_-6px_rgba(0,0,0,0.32)] transition-colors duration-200 select-none"
+            >
+                Claim Your Gift Card
+            </a>
+        </div>
+
+        <!-- 4.5. Trustpilot 4.7/5 Rating Badge -->
+        <div class="animate-fade-up delay-300 w-full flex justify-center pt-0.5 pb-1" aria-label="Rated 4.7 out of 5 on Trustpilot">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 bg-white border border-[#EAEAEA] rounded-full px-4 py-2 shadow-[0_4px_14px_rgba(0,0,0,0.04)]">
+                <!-- Trustpilot Brand Logo -->
+                <div class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-[#00B67A] flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 1.5l3.09 6.26L22 8.77l-5 4.87 1.18 6.88L12 17.27l-6.18 3.25L7 13.64 2 8.77l6.91-1.01L12 1.5z"/>
+                    </svg>
+                    <span class="text-[13px] font-extrabold text-[#111111] tracking-tight">Trustpilot</span>
+                </div>
+
+                <!-- 5 Trustpilot Star Boxes (4 Full Green + 1 70% Green / 30% Gray) -->
+                <div class="flex items-center gap-1" aria-hidden="true">
+                    <!-- Star 1 -->
+                    <span class="w-[18px] h-[18px] bg-[#00B67A] rounded-[2px] flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </span>
+                    <!-- Star 2 -->
+                    <span class="w-[18px] h-[18px] bg-[#00B67A] rounded-[2px] flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </span>
+                    <!-- Star 3 -->
+                    <span class="w-[18px] h-[18px] bg-[#00B67A] rounded-[2px] flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </span>
+                    <!-- Star 4 -->
+                    <span class="w-[18px] h-[18px] bg-[#00B67A] rounded-[2px] flex items-center justify-center">
+                        <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </span>
+                    <!-- Star 5 (70% Green / 30% Light Gray) -->
+                    <span class="w-[18px] h-[18px] rounded-[2px] flex items-center justify-center" style="background: linear-gradient(90deg, #00B67A 70%, #DCDCE6 70%);">
+                        <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </span>
+                </div>
+
+                <!-- Rating Score Label -->
+                <span class="text-[12.5px] font-semibold text-[#333333]">
+                    Excellent <strong class="font-bold text-black">4.7 / 5</strong>
+                </span>
+            </div>
+        </div>
+
+        <!-- 5. Frequently Asked Questions (FAQ) Section -->
+        <section class="animate-fade-up delay-400 w-full pt-3">
+            <h2 class="text-center text-[20px] sm:text-[22px] font-extrabold text-[#111111] tracking-tight mb-4">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="space-y-3" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="accordion-item elevated-card rounded-2xl overflow-hidden transition-all duration-200">
+                    <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-3 focus:outline-none">
+                        <span class="text-[14.5px] sm:text-[15px] font-bold text-[#111111]">
+                            Who is eligible for this offer?
+                        </span>
+                        <svg class="chevron-icon w-4 h-4 text-[#666666] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <p class="px-5 pb-4 pt-0.5 text-[13.5px] sm:text-[14px] text-[#555555] leading-relaxed border-t border-[#F4F4F4]">
+                                Residents 18 years or older who complete the required promotional steps and partner offers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item elevated-card rounded-2xl overflow-hidden transition-all duration-200">
+                    <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-3 focus:outline-none">
+                        <span class="text-[14.5px] sm:text-[15px] font-bold text-[#111111]">
+                            What deals do I need to complete?
+                        </span>
+                        <svg class="chevron-icon w-4 h-4 text-[#666666] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <p class="px-5 pb-4 pt-0.5 text-[13.5px] sm:text-[14px] text-[#555555] leading-relaxed border-t border-[#F4F4F4]">
+                                You will need to complete 4-5 featured partner deals, which may include trying apps, subscriptions, or promotional offers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item elevated-card rounded-2xl overflow-hidden transition-all duration-200">
+                    <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-3 focus:outline-none">
+                        <span class="text-[14.5px] sm:text-[15px] font-bold text-[#111111]">
+                            How will I receive my gift card?
+                        </span>
+                        <svg class="chevron-icon w-4 h-4 text-[#666666] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <p class="px-5 pb-4 pt-0.5 text-[13.5px] sm:text-[14px] text-[#555555] leading-relaxed border-t border-[#F4F4F4]">
+                                Once your completed deals are verified, your $750 Coach digital gift card details will be sent directly to your registered email address.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item elevated-card rounded-2xl overflow-hidden transition-all duration-200">
+                    <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-3 focus:outline-none">
+                        <span class="text-[14.5px] sm:text-[15px] font-bold text-[#111111]">
+                            Can I use this gift card online and in-store?
+                        </span>
+                        <svg class="chevron-icon w-4 h-4 text-[#666666] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <p class="px-5 pb-4 pt-0.5 text-[13.5px] sm:text-[14px] text-[#555555] leading-relaxed border-t border-[#F4F4F4]">
+                                Yes, your Coach gift card can be redeemed both online at Coach.com and at participating Coach retail locations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion-item elevated-card rounded-2xl overflow-hidden transition-all duration-200">
+                    <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left gap-3 focus:outline-none">
+                        <span class="text-[14.5px] sm:text-[15px] font-bold text-[#111111]">
+                            What if I already have a Coach account?
+                        </span>
+                        <svg class="chevron-icon w-4 h-4 text-[#666666] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <p class="px-5 pb-4 pt-0.5 text-[13.5px] sm:text-[14px] text-[#555555] leading-relaxed border-t border-[#F4F4F4]">
+                                Having an existing Coach account does not affect your eligibility—you can still participate and apply the gift card to your account or checkout.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Footer -->
+        <footer class="animate-fade-up delay-500 pt-6 pb-4 text-center">
+            <p class="text-[12px] text-[#8E8E93] font-normal">
+                © 2026 Coach Promotional Offer. All rights reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- Interactive Logic for Live Ticker & Smooth FAQ Accordions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Live Social Proof Pill Cycling
+            const tickerData = [
+                { count: '98 people', location: 'Ontario!' },
+                { count: '114 people', location: 'New York!' },
+                { count: '87 people', location: 'California!' },
+                { count: '103 people', location: 'Texas!' },
+                { count: '92 people', location: 'Florida!' }
+            ];
+
+            let currentIndex = 0;
+            const tickerEl = document.getElementById('social-proof-text');
+
+            if (tickerEl) {
+                setInterval(() => {
+                    // Slide/Fade Out
+                    tickerEl.classList.add('ticker-exit');
+
+                    setTimeout(() => {
+                        currentIndex = (currentIndex + 1) % tickerData.length;
+                        const item = tickerData[currentIndex];
+                        
+                        tickerEl.innerHTML = `<strong class="font-bold text-black">${item.count}</strong> claimed <strong class="font-bold text-black">$750</strong> from <strong class="font-bold text-black underline decoration-black/40 underline-offset-2">${item.location}</strong>`;
+                        
+                        // Position for Slide/Fade In
+                        tickerEl.classList.remove('ticker-exit');
+                        tickerEl.classList.add('ticker-enter');
+
+                        // Trigger reflow
+                        void tickerEl.offsetWidth;
+
+                        // Animate In
+                        tickerEl.classList.remove('ticker-enter');
+                    }, 350);
+                }, 4000);
+            }
+
+            // 2. Interactive FAQ Accordions
+            const accordionItems = document.querySelectorAll('.accordion-item');
+
+            accordionItems.forEach(item => {
+                const trigger = item.querySelector('.accordion-trigger');
+                const content = item.querySelector('.accordion-content');
+
+                trigger.addEventListener('click', () => {
+                    const isOpen = item.classList.contains('active');
+
+                    // Close all other open items for clean mobile UX
+                    accordionItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                            otherItem.querySelector('.accordion-content').classList.remove('open');
+                        }
+                    });
+
+                    // Toggle current item
+                    if (isOpen) {
+                        item.classList.remove('active');
+                        content.classList.remove('open');
+                    } else {
+                        item.classList.add('active');
+                        content.classList.add('open');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
